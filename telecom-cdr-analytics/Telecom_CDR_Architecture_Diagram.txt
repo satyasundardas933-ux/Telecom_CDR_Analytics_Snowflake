@@ -1,0 +1,48 @@
+TELECOM CDR ANALYTICS PLATFORM END-TO-END DATA ENGINEERING ARCHITECTURE
+==============================================================
+
+                +---------------------------+
+                |   Synthetic CDR Generator |
+                |   (Python + Faker)        |
+                +------------+--------------+
+                             |
+                             v
+                +---------------------------+
+                |        ETL Pipeline       |
+                |  (Extract / Transform /   |
+                |           Load)           |
+                +------------+--------------+
+                             |
+                             v
+                +---------------------------+
+                |     Apache Spark Layer    |
+                |  - Batch Processing       |
+                |  - Streaming Simulation   |
+                +------------+--------------+
+                             |
+                             v
+                +---------------------------+
+                |   Snowflake Data Warehouse|
+                |  - Star Schema            |
+                |  - Clustering             |
+                |  - Time Travel            |
+                |  - RBAC & Secure Views    |
+                +------------+--------------+
+                             |
+                             v
+                +---------------------------+
+                | Streamlit Executive       |
+                | Dashboard (Interactive BI)|
+                +---------------------------+
+
+DATA FLOW SUMMARY
+
+Raw CDR Data → ETL → Spark Processing → Snowflake Storage → Dashboard
+Insights
+
+KEY FEATURES IMPLEMENTED
+
+• Star Schema Data Modeling • Advanced SQL (CTE, Window Functions) •
+Performance Optimization (Clustering) • Role-Based Access Control (RBAC)
+• Secure Views for PII Protection • Executive-Level KPI Dashboard
+

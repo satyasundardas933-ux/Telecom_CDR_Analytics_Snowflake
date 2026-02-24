@@ -1,0 +1,9 @@
+pandas
+numpy
+faker
+streamlit
+plotly
+python-dotenv
+snowflake-connector-python==4.0.0
+cryptography==41.0.7
+pyOpenSSL==24.0.0
